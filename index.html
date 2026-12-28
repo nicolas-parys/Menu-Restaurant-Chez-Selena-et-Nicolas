@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chez Séléna et Nicolas — Menu</title>
+
+  <!-- ===== STYLE (couleurs, polices, mise en page) ===== -->
+  <style>
+    /* Couleurs du site : change-les ici pour tout modifier d'un coup */
+    :root {
+      --fond: #faf6ef;      /* fond crème */
+      --texte: #2b2118;     /* brun foncé */
+      --accent: #a4452c;    /* rouge brique */
+      --doux: #8a7b6b;      /* gris-brun pour les descriptions */
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--fond);
+      color: var(--texte);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+    }
+
+    /* En-tête */
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+    /* Titre plus petit sur téléphone */
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+    }
+    header p {
+      color: var(--doux);
+      font-style: italic;
+      margin-top: 8px;
+    }
+
+    /* Menu de navigation (Entrées, Plats...) */
+    nav {
+      text-align: center;
+      position: sticky;
+      top: 0;
+      background: var(--fond);
+      padding: 12px 0;
+      border-top: 1px solid #e3d9c8;
+      border-bottom: 1px solid #e3d9c8;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    /* Contenu principal */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Une catégorie (Entrées, Plats...) */
+    section { margin: 40px 0; }
+    section h2 {
+      color: var(--accent);
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    /* Un plat */
+    .plat { margin-bottom: 18px; }
+    .ligne {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .nom { font-weight: bold; font-size: 1.1rem; }
+    .points { flex: 1; border-bottom: 2px dotted #cbbfae; }
+    .prix { font-weight: bold; color: var(--accent); }
+    .description {
+      color: var(--doux);
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    /* Pied de page */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--doux);
+      border-top: 1px solid #e3d9c8;
+      margin-top: 40px;
+    }
+    footer strong { color: var(--texte); }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header>
+    <h1>Chez Séléna et Nicolas</h1>
+    <p>Cuisine maison · Produits frais et locaux</p>
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="#entrees">Entrées</a>
+    <a href="#plats">Plats</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#boissons">Boissons</a>
+  </nav>
+
+  <main>
+
+    <!-- ===== ENTRÉES ===== -->
+    <section id="entrees">
+      <h2>Entrées</h2>
+
+      <!-- Pour ajouter un plat : copie un bloc <div class="plat"> ... </div> -->
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Croquettes aux crevettes grises</span>
+          <span class="points"></span>
+          <span class="prix">14 €</span>
+        </div>
+        <p class="description">Deux croquettes maison, persil frit et citron</p>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Soupe du jour</span>
+          <span class="points"></span>
+          <span class="prix">7 €</span>
+        </div>
+        <p class="description">Selon le marché, servie avec du pain grillé</p>
+      </div>
+    </section>
+
+    <!-- ===== PLATS ===== -->
+    <section id="plats">
+      <h2>Plats</h2>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Carbonnade flamande</span>
+          <span class="points"></span>
+          <span class="prix">22 €</span>
+        </div>
+        <p class="description">Bœuf mijoté à la bière brune, frites maison</p>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Boulettes sauce lapin</span>
+          <span class="points"></span>
+          <span class="prix">18 €</span>
+        </div>
+        <p class="description">Recette liégeoise, sirop de Liège et oignons</p>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Risotto aux champignons</span>
+          <span class="points"></span>
+          <span class="prix">19 €</span>
+        </div>
+        <p class="description">Plat végétarien, parmesan et huile de truffe</p>
+      </div>
+    </section>
+
+    <!-- ===== DESSERTS ===== -->
+    <section id="desserts">
+      <h2>Desserts</h2>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Gaufre de Bruxelles</span>
+          <span class="points"></span>
+          <span class="prix">8 €</span>
+        </div>
+        <p class="description">Sucre impalpable, chantilly ou chocolat chaud</p>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Dame blanche</span>
+          <span class="points"></span>
+          <span class="prix">9 €</span>
+        </div>
+        <p class="description">Glace vanille, chocolat belge fondu</p>
+      </div>
+    </section>
+
+    <!-- ===== BOISSONS ===== -->
+    <section id="boissons">
+      <h2>Boissons</h2>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Bière pression (25 cl)</span>
+          <span class="points"></span>
+          <span class="prix">3,50 €</span>
+        </div>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Eau plate ou pétillante (50 cl)</span>
+          <span class="points"></span>
+          <span class="prix">4 €</span>
+        </div>
+      </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Café</span>
+          <span class="points"></span>
+          <span class="prix">2,80 €</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer>
+    <p><strong>Horaires</strong> : du mardi au samedi, 12 h – 14 h 30 et 18 h 30 – 22 h</p>
+    <p><strong>Adresse</strong> : [ADRESSE DU RESTAURANT]</p>
+    <p><strong>Réservations</strong> : [TÉLÉPHONE]</p>
+  </footer>
+
+</body>
+</html>
