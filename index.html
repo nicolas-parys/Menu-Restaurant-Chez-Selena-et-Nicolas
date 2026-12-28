@@ -102,6 +102,32 @@
       margin-top: 40px;
     }
     footer strong { color: var(--texte); }
+
+    /* Sans prix : plats centrés */
+    .plat { text-align: center; }
+    .ligne { justify-content: center; }
+    .nom a { color: var(--texte); text-decoration: underline dotted var(--accent); }
+    .nom a:hover { color: var(--accent); }
+
+    /* Mention en petit (astérisque) */
+    .mention {
+      text-align: center;
+      font-size: 0.85rem;
+      font-style: italic;
+      color: var(--doux);
+      margin-top: 30px;
+    }
+
+    /* Message quand une catégorie est vide */
+    .note {
+      text-align: center;
+      font-style: italic;
+      color: var(--doux);
+      background: #f1e8da;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 6px;
+    }
   </style>
 </head>
 
@@ -110,7 +136,7 @@
   <!-- ===== EN-TÊTE ===== -->
   <header>
     <h1>Chez Séléna et Nicolas</h1>
-    <p>Cuisine maison · Produits frais et locaux</p>
+    <p>Cuisine maison · Tout est offert</p>
   </header>
 
   <!-- ===== NAVIGATION ===== -->
@@ -126,56 +152,30 @@
     <!-- ===== ENTRÉES ===== -->
     <section id="entrees">
       <h2>Entrées</h2>
-
-      <!-- Pour ajouter un plat : copie un bloc <div class="plat"> ... </div> -->
-      <div class="plat">
-        <div class="ligne">
-          <span class="nom">Croquettes aux crevettes grises</span>
-          <span class="points"></span>
-          <span class="prix">14 €</span>
-        </div>
-        <p class="description">Deux croquettes maison, persil frit et citron</p>
-      </div>
-
-      <div class="plat">
-        <div class="ligne">
-          <span class="nom">Soupe du jour</span>
-          <span class="points"></span>
-          <span class="prix">7 €</span>
-        </div>
-        <p class="description">Selon le marché, servie avec du pain grillé</p>
-      </div>
+      <p class="note">
+        Pas d'entrée aujourd'hui, malheureusement : le chef n'a pas pu en préparer.
+        Mycroft et Lucifer ont tout mangé, sur ordre du chef Tigrous, transmis par MiaouChat. 🐾
+      </p>
     </section>
 
     <!-- ===== PLATS ===== -->
     <section id="plats">
       <h2>Plats</h2>
 
+      <!-- Pour ajouter un plat : copie un bloc <div class="plat"> ... </div> -->
       <div class="plat">
         <div class="ligne">
-          <span class="nom">Carbonnade flamande</span>
-          <span class="points"></span>
-          <span class="prix">22 €</span>
+          <span class="nom">Volaille aussi blanche que
+            <a href="https://gameofthrones.fandom.com/wiki/Daenerys_Targaryen" target="_blank">Daenerys Targaryen</a></span>
         </div>
-        <p class="description">Bœuf mijoté à la bière brune, frites maison</p>
+        <p class="description">Accompagnée de la sauce maison du chef lui-même</p>
       </div>
 
       <div class="plat">
         <div class="ligne">
-          <span class="nom">Boulettes sauce lapin</span>
-          <span class="points"></span>
-          <span class="prix">18 €</span>
+          <span class="nom">La cuisse de Misha Collins (ce n'est pas un kidnapping)</span>
         </div>
-        <p class="description">Recette liégeoise, sirop de Liège et oignons</p>
-      </div>
-
-      <div class="plat">
-        <div class="ligne">
-          <span class="nom">Risotto aux champignons</span>
-          <span class="points"></span>
-          <span class="prix">19 €</span>
-        </div>
-        <p class="description">Plat végétarien, parmesan et huile de truffe</p>
+        <p class="description">Accompagnée de la sauce maison du chef lui-même</p>
       </div>
     </section>
 
@@ -185,20 +185,8 @@
 
       <div class="plat">
         <div class="ligne">
-          <span class="nom">Gaufre de Bruxelles</span>
-          <span class="points"></span>
-          <span class="prix">8 €</span>
+          <span class="nom">La vanille ou la fraise ?</span>
         </div>
-        <p class="description">Sucre impalpable, chantilly ou chocolat chaud</p>
-      </div>
-
-      <div class="plat">
-        <div class="ligne">
-          <span class="nom">Dame blanche</span>
-          <span class="points"></span>
-          <span class="prix">9 €</span>
-        </div>
-        <p class="description">Glace vanille, chocolat belge fondu</p>
       </div>
     </section>
 
@@ -208,36 +196,36 @@
 
       <div class="plat">
         <div class="ligne">
-          <span class="nom">Bière pression (25 cl)</span>
-          <span class="points"></span>
-          <span class="prix">3,50 €</span>
-        </div>
-      </div>
-
-      <div class="plat">
-        <div class="ligne">
-          <span class="nom">Eau plate ou pétillante (50 cl)</span>
-          <span class="points"></span>
-          <span class="prix">4 €</span>
+          <span class="nom">Vin millésime 1984</span>
         </div>
       </div>
 
       <div class="plat">
         <div class="ligne">
           <span class="nom">Café</span>
-          <span class="points"></span>
-          <span class="prix">2,80 €</span>
         </div>
       </div>
+
+      <div class="plat">
+        <div class="ligne">
+          <span class="nom">Une tasse de Thé HAArry ?</span>
+        </div>
+      </div>
+
+      <!-- Petite mention sous les boissons -->
+      <p class="mention">
+        * Tout ici est certifié sans noix, fruits à coque, graines de sésame, coco,
+        peau de pomme, acariens, poils d'animaux et bouleau.
+        Le repas est aussi bon que les 5 premières saisons de Supernatural.
+      </p>
     </section>
 
   </main>
 
   <!-- ===== PIED DE PAGE ===== -->
   <footer>
-    <p><strong>Horaires</strong> : du mardi au samedi, 12 h – 14 h 30 et 18 h 30 – 22 h</p>
-    <p><strong>Adresse</strong> : [ADRESSE DU RESTAURANT]</p>
-    <p><strong>Réservations</strong> : [TÉLÉPHONE]</p>
+    <p><strong>Horaires</strong> : ouvert seulement quand Madame Séléna le décide</p>
+    <p><strong>Adresse</strong> : 221B Baker Street, Marylebone, Genappe, NW1 6XE</p>
   </footer>
 
 </body>
